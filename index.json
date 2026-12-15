@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "generated_from": "main",
+ "apps": [
+  {
+   "id": "activitylarper",
+   "name": "Activity LARPer",
+   "description": "Show a game as running in Discord",
+   "repo": "unknown-566/variadex-apps",
+   "tag_prefix": "activitylarper-v",
+   "exe": "ActivityLARPer.exe",
+   "args": [],
+   "prerelease": false,
+   "author": {
+    "name": "unknown-566",
+    "github": "https://github.com/unknown-566",
+    "links": []
+   },
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/main/apps/activitylarper/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/main/apps/activitylarper/banner.png",
+   "releases": [
+    {
+     "tag_name": "activitylarper-v1.0.0",
+     "name": "Activity LARPer 1.0.0",
+     "body": "Activity LARPer 1.0.0",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-12-14T20:54:54Z",
+     "assets": [
+      {
+       "name": "activitylarper-1.0.0.zip",
+       "size": 2655926,
+       "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/881700604",
+       "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/activitylarper-v1.0.0/activitylarper-1.0.0.zip",
+       "digest": "sha256:8916ca66187dbbbe397b71fc48e5947e72420aa9619f05fd93068fadab670d4f"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

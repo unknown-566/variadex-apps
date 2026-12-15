@@ -1,0 +1,44 @@
+# Rebuilds index.json whenever an app folder changes on main or a release is added, edited or removed.
+# The Variadex launcher reads only that file, so it never runs into GitHub's API limits.
+name: Build index
+
+on:
+  push:
+    branches: [main]
+    paths: ['apps/**', 'scripts/build-index.mjs', '.github/workflows/index.yml']
+  release:
+    types: [published, edited, deleted, unpublished, prereleased, released]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-index
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build index.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          export GITHUB_SHA="$(git rev-parse HEAD)"
+          node scripts/build-index.mjs
+      - name: Commit index.json when it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.json
+          if git diff --cached --quiet; then echo "index.json unchanged"; exit 0; fi
+          git commit -m "Rebuild index.json"
+          git pull --rebase origin main
+          git push origin HEAD:main

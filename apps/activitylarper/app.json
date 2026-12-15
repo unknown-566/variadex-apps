@@ -1,0 +1,11 @@
+{
+  "id": "activitylarper",
+  "name": "Activity LARPer",
+  "description": "Show a game as running in Discord",
+  "exe": "ActivityLARPer.exe",
+  "author": {
+    "name": "unknown-566",
+    "github": "https://github.com/unknown-566",
+    "links": []
+  }
+}
