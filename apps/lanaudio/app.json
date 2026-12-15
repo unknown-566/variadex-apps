@@ -1,0 +1,12 @@
+{
+  "id": "lanaudio",
+  "name": "LanAudio",
+  "description": "Send audio between PCs on your local network",
+  "category": "Tools",
+  "exe": "LanAudio.exe",
+  "author": {
+    "name": "unknown-566",
+    "github": "https://github.com/unknown-566",
+    "links": []
+  }
+}
