@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_from": "79aabc5dc2962879afac433f5d2b18aebe9b9ff8",
+ "generated_from": "b5eb19c1c1d06e79b8726bd8c55d32a10d89c4e4",
  "apps": [
   {
    "id": "activitylarper",
@@ -16,8 +16,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/79aabc5dc2962879afac433f5d2b18aebe9b9ff8/apps/activitylarper/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/79aabc5dc2962879afac433f5d2b18aebe9b9ff8/apps/activitylarper/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/b5eb19c1c1d06e79b8726bd8c55d32a10d89c4e4/apps/activitylarper/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/b5eb19c1c1d06e79b8726bd8c55d32a10d89c4e4/apps/activitylarper/banner.png",
    "releases": [
     {
      "tag_name": "activitylarper-v1.0.0",
@@ -33,6 +33,43 @@
        "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/881700604",
        "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/activitylarper-v1.0.0/activitylarper-1.0.0.zip",
        "digest": "sha256:8916ca66187dbbbe397b71fc48e5947e72420aa9619f05fd93068fadab670d4f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lanaudio",
+   "name": "LanAudio",
+   "description": "Send audio between PCs on your local network",
+   "category": "Tools",
+   "repo": "unknown-566/variadex-apps",
+   "tag_prefix": "lanaudio-v",
+   "exe": "LanAudio.exe",
+   "args": [],
+   "prerelease": false,
+   "author": {
+    "name": "unknown-566",
+    "github": "https://github.com/unknown-566",
+    "links": []
+   },
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/b5eb19c1c1d06e79b8726bd8c55d32a10d89c4e4/apps/lanaudio/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/b5eb19c1c1d06e79b8726bd8c55d32a10d89c4e4/apps/lanaudio/banner.png",
+   "releases": [
+    {
+     "tag_name": "lanaudio-v1.0.0",
+     "name": "LanAudio 1.0.0",
+     "body": "First release.",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-12-15T18:51:57Z",
+     "assets": [
+      {
+       "name": "LanAudio-1.0.0.zip",
+       "size": 348975,
+       "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/886623915",
+       "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/lanaudio-v1.0.0/LanAudio-1.0.0.zip",
+       "digest": "sha256:f3bf30670d022ef21b671d841d29b5b9c439d338021d6bce2ecf320969edd558"
       }
      ]
     }
