@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_from": "main",
+ "generated_from": "79aabc5dc2962879afac433f5d2b18aebe9b9ff8",
  "apps": [
   {
    "id": "activitylarper",
@@ -16,8 +16,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/main/apps/activitylarper/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/main/apps/activitylarper/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/79aabc5dc2962879afac433f5d2b18aebe9b9ff8/apps/activitylarper/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/79aabc5dc2962879afac433f5d2b18aebe9b9ff8/apps/activitylarper/banner.png",
    "releases": [
     {
      "tag_name": "activitylarper-v1.0.0",
