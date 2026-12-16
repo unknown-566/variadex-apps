@@ -1,0 +1,10 @@
+{
+  "id": "ftpmanager",
+  "name": "FTP Manager",
+  "description": "Browse, transfer and stream files from FTP, FTPS and SMB servers in a wide launcher-style window.",
+  "category": "Tools",
+  "exe": "FTP Manager.exe",
+  "author": {
+    "name": "AimDev"
+  }
+}
