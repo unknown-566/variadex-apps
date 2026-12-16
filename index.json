@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_from": "aea89c93578812368acc1e5fea32cb4795c928bf",
+ "generated_from": "2002cdf113524748d27281745e699b71b05b2832",
  "apps": [
   {
    "id": "aam-saltman-must-die",
@@ -17,8 +17,8 @@
     "github": "https://github.com/kerevilo2",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aea89c93578812368acc1e5fea32cb4795c928bf/apps/aam-saltman-must-die/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aea89c93578812368acc1e5fea32cb4795c928bf/apps/aam-saltman-must-die/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/2002cdf113524748d27281745e699b71b05b2832/apps/aam-saltman-must-die/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/2002cdf113524748d27281745e699b71b05b2832/apps/aam-saltman-must-die/banner.png",
    "releases": [
     {
      "tag_name": "aam-saltman-must-die-v1.0.21",
@@ -70,8 +70,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aea89c93578812368acc1e5fea32cb4795c928bf/apps/activitylarper/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aea89c93578812368acc1e5fea32cb4795c928bf/apps/activitylarper/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/2002cdf113524748d27281745e699b71b05b2832/apps/activitylarper/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/2002cdf113524748d27281745e699b71b05b2832/apps/activitylarper/banner.png",
    "releases": [
     {
      "tag_name": "activitylarper-v1.0.0",
@@ -107,8 +107,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aea89c93578812368acc1e5fea32cb4795c928bf/apps/lanaudio/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aea89c93578812368acc1e5fea32cb4795c928bf/apps/lanaudio/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/2002cdf113524748d27281745e699b71b05b2832/apps/lanaudio/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/2002cdf113524748d27281745e699b71b05b2832/apps/lanaudio/banner.png",
    "releases": [
     {
      "tag_name": "lanaudio-v1.0.0",
@@ -124,6 +124,49 @@
        "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/886623915",
        "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/lanaudio-v1.0.0/LanAudio-1.0.0.zip",
        "digest": "sha256:f3bf30670d022ef21b671d841d29b5b9c439d338021d6bce2ecf320969edd558"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unktilz",
+   "name": "unktilz",
+   "description": "All the tools you keep searching for, run locally. Opens in your browser.",
+   "category": "Tools",
+   "repo": "unknown-566/variadex-apps",
+   "tag_prefix": "unktilz-v",
+   "exe": "node.exe",
+   "args": [
+    "node_modules/vite/bin/vite.js",
+    "preview",
+    "--port",
+    "5173",
+    "--open"
+   ],
+   "prerelease": false,
+   "author": {
+    "name": "unknown-566",
+    "github": "https://github.com/unknown-566",
+    "links": []
+   },
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/2002cdf113524748d27281745e699b71b05b2832/apps/unktilz/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/2002cdf113524748d27281745e699b71b05b2832/apps/unktilz/banner.png",
+   "releases": [
+    {
+     "tag_name": "unktilz-v1.31.0",
+     "name": "unktilz 1.31.0",
+     "body": "First release in Variadex.",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-12-16T10:21:49Z",
+     "assets": [
+      {
+       "name": "unktilz-1.31.0-win-x64.zip",
+       "size": 91796017,
+       "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/889889240",
+       "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/unktilz-v1.31.0/unktilz-1.31.0-win-x64.zip",
+       "digest": "sha256:7927e43f2cf527ff3d881a6e95430d9e6af139ab94eb8d65094b0601b0bb2f0a"
       }
      ]
     }
