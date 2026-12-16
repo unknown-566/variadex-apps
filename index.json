@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_from": "4073e4240624f6669cb6355ab16c74da2d6a50df",
+ "generated_from": "1b4cd9bd041ed66194f6c76bad85e95a835c6e3a",
  "apps": [
   {
    "id": "aam-saltman-must-die",
@@ -17,9 +17,26 @@
     "github": "https://github.com/kerevilo2",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/4073e4240624f6669cb6355ab16c74da2d6a50df/apps/aam-saltman-must-die/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/4073e4240624f6669cb6355ab16c74da2d6a50df/apps/aam-saltman-must-die/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/1b4cd9bd041ed66194f6c76bad85e95a835c6e3a/apps/aam-saltman-must-die/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/1b4cd9bd041ed66194f6c76bad85e95a835c6e3a/apps/aam-saltman-must-die/banner.png",
    "releases": [
+    {
+     "tag_name": "aam-saltman-must-die-v1.0.21",
+     "name": "Aam Saltman Must Die 1.0.21",
+     "body": "Made by kerevilo2: https://github.com/kerevilo2/Aam-Saltman-Must-Die",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-12-16T09:41:49Z",
+     "assets": [
+      {
+       "name": "AamSaltmanMustDie-v1.0.21-win-x64.zip",
+       "size": 154086544,
+       "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/889729474",
+       "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/aam-saltman-must-die-v1.0.21/AamSaltmanMustDie-v1.0.21-win-x64.zip",
+       "digest": "sha256:745e22adb588f8017dc717ffea1a009462db33847dbecb5bcc5de114bdc343ea"
+      }
+     ]
+    },
     {
      "tag_name": "aam-saltman-must-die-v1.0.20",
      "name": "Aam Saltman Must Die 1.0.20",
@@ -53,8 +70,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/4073e4240624f6669cb6355ab16c74da2d6a50df/apps/activitylarper/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/4073e4240624f6669cb6355ab16c74da2d6a50df/apps/activitylarper/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/1b4cd9bd041ed66194f6c76bad85e95a835c6e3a/apps/activitylarper/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/1b4cd9bd041ed66194f6c76bad85e95a835c6e3a/apps/activitylarper/banner.png",
    "releases": [
     {
      "tag_name": "activitylarper-v1.0.0",
@@ -90,8 +107,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/4073e4240624f6669cb6355ab16c74da2d6a50df/apps/lanaudio/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/4073e4240624f6669cb6355ab16c74da2d6a50df/apps/lanaudio/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/1b4cd9bd041ed66194f6c76bad85e95a835c6e3a/apps/lanaudio/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/1b4cd9bd041ed66194f6c76bad85e95a835c6e3a/apps/lanaudio/banner.png",
    "releases": [
     {
      "tag_name": "lanaudio-v1.0.0",
