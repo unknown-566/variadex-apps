@@ -1,7 +1,44 @@
 {
  "format": 1,
- "generated_from": "a961ed6b3cf311e9e0647978b6f0f9496937d034",
+ "generated_from": "4073e4240624f6669cb6355ab16c74da2d6a50df",
  "apps": [
+  {
+   "id": "aam-saltman-must-die",
+   "name": "Aam Saltman Must Die",
+   "description": "A satire shooter with nine bosses, where the fight spreads across several windows on your desktop",
+   "category": "Games",
+   "repo": "unknown-566/variadex-apps",
+   "tag_prefix": "aam-saltman-must-die-v",
+   "exe": "Aam Saltman Must Die.exe",
+   "args": [],
+   "prerelease": false,
+   "author": {
+    "name": "kerevilo2",
+    "github": "https://github.com/kerevilo2",
+    "links": []
+   },
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/4073e4240624f6669cb6355ab16c74da2d6a50df/apps/aam-saltman-must-die/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/4073e4240624f6669cb6355ab16c74da2d6a50df/apps/aam-saltman-must-die/banner.png",
+   "releases": [
+    {
+     "tag_name": "aam-saltman-must-die-v1.0.20",
+     "name": "Aam Saltman Must Die 1.0.20",
+     "body": "Made by kerevilo2: https://github.com/kerevilo2/Aam-Saltman-Must-Die",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-12-16T09:32:09Z",
+     "assets": [
+      {
+       "name": "AamSaltmanMustDie-v1.0.20-win-x64.zip",
+       "size": 154013008,
+       "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/889691103",
+       "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/aam-saltman-must-die-v1.0.20/AamSaltmanMustDie-v1.0.20-win-x64.zip",
+       "digest": "sha256:5225abd178b69b5ccdd7f657771a682de9948972b712df9bef6c2a4110ec6e99"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "activitylarper",
    "name": "Activity LARPer",
@@ -16,8 +53,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/a961ed6b3cf311e9e0647978b6f0f9496937d034/apps/activitylarper/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/a961ed6b3cf311e9e0647978b6f0f9496937d034/apps/activitylarper/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/4073e4240624f6669cb6355ab16c74da2d6a50df/apps/activitylarper/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/4073e4240624f6669cb6355ab16c74da2d6a50df/apps/activitylarper/banner.png",
    "releases": [
     {
      "tag_name": "activitylarper-v1.0.0",
@@ -53,8 +90,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/a961ed6b3cf311e9e0647978b6f0f9496937d034/apps/lanaudio/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/a961ed6b3cf311e9e0647978b6f0f9496937d034/apps/lanaudio/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/4073e4240624f6669cb6355ab16c74da2d6a50df/apps/lanaudio/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/4073e4240624f6669cb6355ab16c74da2d6a50df/apps/lanaudio/banner.png",
    "releases": [
     {
      "tag_name": "lanaudio-v1.0.0",
