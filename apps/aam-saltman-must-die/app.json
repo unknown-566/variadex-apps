@@ -1,0 +1,12 @@
+{
+  "id": "aam-saltman-must-die",
+  "name": "Aam Saltman Must Die",
+  "description": "A satire shooter with nine bosses, where the fight spreads across several windows on your desktop",
+  "category": "Games",
+  "exe": "Aam Saltman Must Die.exe",
+  "author": {
+    "name": "kerevilo2",
+    "github": "https://github.com/kerevilo2",
+    "links": []
+  }
+}
