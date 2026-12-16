@@ -1,0 +1,13 @@
+{
+  "id": "unktilz",
+  "name": "unktilz",
+  "description": "All the tools you keep searching for, run locally. Opens in your browser.",
+  "category": "Tools",
+  "exe": "node.exe",
+  "args": ["node_modules/vite/bin/vite.js", "preview", "--port", "5173", "--open"],
+  "author": {
+    "name": "unknown-566",
+    "github": "https://github.com/unknown-566",
+    "links": []
+  }
+}
