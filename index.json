@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_from": "9bc61ef62543f28e0b46bb28f38dda72e8d44385",
+ "generated_from": "413f0d393d13330faa3921075d968b093766b167",
  "apps": [
   {
    "id": "aam-saltman-must-die",
@@ -17,8 +17,8 @@
     "github": "https://github.com/kerevilo2",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/9bc61ef62543f28e0b46bb28f38dda72e8d44385/apps/aam-saltman-must-die/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/9bc61ef62543f28e0b46bb28f38dda72e8d44385/apps/aam-saltman-must-die/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/413f0d393d13330faa3921075d968b093766b167/apps/aam-saltman-must-die/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/413f0d393d13330faa3921075d968b093766b167/apps/aam-saltman-must-die/banner.png",
    "releases": [
     {
      "tag_name": "aam-saltman-must-die-v1.0.21",
@@ -70,8 +70,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/9bc61ef62543f28e0b46bb28f38dda72e8d44385/apps/activitylarper/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/9bc61ef62543f28e0b46bb28f38dda72e8d44385/apps/activitylarper/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/413f0d393d13330faa3921075d968b093766b167/apps/activitylarper/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/413f0d393d13330faa3921075d968b093766b167/apps/activitylarper/banner.png",
    "releases": [
     {
      "tag_name": "activitylarper-v1.0.0",
@@ -93,6 +93,42 @@
    ]
   },
   {
+   "id": "ftpmanager",
+   "name": "FTP Manager",
+   "description": "Browse, transfer and stream files from FTP, FTPS and SMB servers in a wide launcher-style window.",
+   "category": "Tools",
+   "repo": "unknown-566/variadex-apps",
+   "tag_prefix": "ftpmanager-v",
+   "exe": "FTP Manager.exe",
+   "args": [],
+   "prerelease": false,
+   "author": {
+    "name": "AimDev",
+    "links": []
+   },
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/413f0d393d13330faa3921075d968b093766b167/apps/ftpmanager/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/413f0d393d13330faa3921075d968b093766b167/apps/ftpmanager/banner.png",
+   "releases": [
+    {
+     "tag_name": "ftpmanager-v1.8.1",
+     "name": "FPT Manager 1.8.1",
+     "body": "## FTP Manager 1.8.1\r\n\r\nA wide, launcher-style FTP client for Windows. No install and no Node.js needed. Unzip and run `FTP Manager.exe`.\r\n\r\n### Features\r\n- Connect over FTP, explicit FTPS, implicit FTPS and SMB\r\n- Saved servers with passwords encrypted by Windows (DPAPI), pin to top, and a health check with latency\r\n- Browse with Back / Forward / Home, instant folder search and sorting\r\n- Batch rename, move, delete and download for multiple files\r\n- Dual-pane view (server | this PC) with drag and drop, including from Explorer\r\n- Stream audio and video straight from the server, preview images, and edit text files\r\n- Local Files tab, light and dark themes, four accent colors, English and Czech",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-12-16T21:01:36Z",
+     "assets": [
+      {
+       "name": "FTP-Manager-v1.8.1-Windows-x64.zip",
+       "size": 106226155,
+       "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/892443607",
+       "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/ftpmanager-v1.8.1/FTP-Manager-v1.8.1-Windows-x64.zip",
+       "digest": "sha256:d8fd38b8be5328656d77f5afdb0615eeb0b8d6794f5fef213cb9451063f750fb"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "lanaudio",
    "name": "LanAudio",
    "description": "Send audio between PCs on your local network",
@@ -107,8 +143,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/9bc61ef62543f28e0b46bb28f38dda72e8d44385/apps/lanaudio/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/9bc61ef62543f28e0b46bb28f38dda72e8d44385/apps/lanaudio/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/413f0d393d13330faa3921075d968b093766b167/apps/lanaudio/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/413f0d393d13330faa3921075d968b093766b167/apps/lanaudio/banner.png",
    "releases": [
     {
      "tag_name": "lanaudio-v1.0.0",
@@ -150,8 +186,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/9bc61ef62543f28e0b46bb28f38dda72e8d44385/apps/unktilz/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/9bc61ef62543f28e0b46bb28f38dda72e8d44385/apps/unktilz/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/413f0d393d13330faa3921075d968b093766b167/apps/unktilz/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/413f0d393d13330faa3921075d968b093766b167/apps/unktilz/banner.png",
    "releases": [
     {
      "tag_name": "unktilz-v1.31.0",
