@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_from": "d520518a6bfbaa3f93b97676360a5a88c9cf587a",
+ "generated_from": "aea89c93578812368acc1e5fea32cb4795c928bf",
  "apps": [
   {
    "id": "aam-saltman-must-die",
@@ -17,13 +17,13 @@
     "github": "https://github.com/kerevilo2",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/d520518a6bfbaa3f93b97676360a5a88c9cf587a/apps/aam-saltman-must-die/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/d520518a6bfbaa3f93b97676360a5a88c9cf587a/apps/aam-saltman-must-die/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aea89c93578812368acc1e5fea32cb4795c928bf/apps/aam-saltman-must-die/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aea89c93578812368acc1e5fea32cb4795c928bf/apps/aam-saltman-must-die/banner.png",
    "releases": [
     {
      "tag_name": "aam-saltman-must-die-v1.0.21",
      "name": "Aam Saltman Must Die 1.0.21",
-     "body": "Made by kerevilo2: https://github.com/kerevilo2/Aam-Saltman-Must-Die",
+     "body": "* updated icons",
      "draft": false,
      "prerelease": false,
      "published_at": "2026-12-16T09:41:49Z",
@@ -70,8 +70,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/d520518a6bfbaa3f93b97676360a5a88c9cf587a/apps/activitylarper/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/d520518a6bfbaa3f93b97676360a5a88c9cf587a/apps/activitylarper/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aea89c93578812368acc1e5fea32cb4795c928bf/apps/activitylarper/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aea89c93578812368acc1e5fea32cb4795c928bf/apps/activitylarper/banner.png",
    "releases": [
     {
      "tag_name": "activitylarper-v1.0.0",
@@ -107,8 +107,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/d520518a6bfbaa3f93b97676360a5a88c9cf587a/apps/lanaudio/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/d520518a6bfbaa3f93b97676360a5a88c9cf587a/apps/lanaudio/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aea89c93578812368acc1e5fea32cb4795c928bf/apps/lanaudio/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aea89c93578812368acc1e5fea32cb4795c928bf/apps/lanaudio/banner.png",
    "releases": [
     {
      "tag_name": "lanaudio-v1.0.0",
