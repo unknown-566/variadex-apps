@@ -1,0 +1,8 @@
+{
+  "id": "mosszero",
+  "name": "Moss Zero",
+  "description": "Windows console multitool for inspecting local hardware and authorized networks, with Epson projector control.",
+  "category": "Tools",
+  "exe": "MossZero.exe",
+  "author": { "name": "v3lvics", "github": "https://github.com/v3lvics" }
+}
