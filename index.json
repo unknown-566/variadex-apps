@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_from": "cc5099907e296abdd100f88218cc7fbb7159e1ca",
+ "generated_from": "aeac060e29faef90fbd7e5d750eaabf318859cb4",
  "apps": [
   {
    "id": "aam-saltman-must-die",
@@ -17,8 +17,8 @@
     "github": "https://github.com/kerevilo2",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/cc5099907e296abdd100f88218cc7fbb7159e1ca/apps/aam-saltman-must-die/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/cc5099907e296abdd100f88218cc7fbb7159e1ca/apps/aam-saltman-must-die/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aeac060e29faef90fbd7e5d750eaabf318859cb4/apps/aam-saltman-must-die/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aeac060e29faef90fbd7e5d750eaabf318859cb4/apps/aam-saltman-must-die/banner.png",
    "releases": [
     {
      "tag_name": "aam-saltman-must-die-v1.0.21",
@@ -71,8 +71,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/cc5099907e296abdd100f88218cc7fbb7159e1ca/apps/activitylarper/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/cc5099907e296abdd100f88218cc7fbb7159e1ca/apps/activitylarper/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aeac060e29faef90fbd7e5d750eaabf318859cb4/apps/activitylarper/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aeac060e29faef90fbd7e5d750eaabf318859cb4/apps/activitylarper/banner.png",
    "releases": [
     {
      "tag_name": "activitylarper-v1.0.0",
@@ -107,8 +107,8 @@
     "name": "AimDev",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/cc5099907e296abdd100f88218cc7fbb7159e1ca/apps/ftpmanager/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/cc5099907e296abdd100f88218cc7fbb7159e1ca/apps/ftpmanager/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aeac060e29faef90fbd7e5d750eaabf318859cb4/apps/ftpmanager/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aeac060e29faef90fbd7e5d750eaabf318859cb4/apps/ftpmanager/banner.png",
    "releases": [
     {
      "tag_name": "ftpmanager-v1.8.1",
@@ -144,8 +144,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/cc5099907e296abdd100f88218cc7fbb7159e1ca/apps/lanaudio/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/cc5099907e296abdd100f88218cc7fbb7159e1ca/apps/lanaudio/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aeac060e29faef90fbd7e5d750eaabf318859cb4/apps/lanaudio/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aeac060e29faef90fbd7e5d750eaabf318859cb4/apps/lanaudio/banner.png",
    "releases": [
     {
      "tag_name": "lanaudio-v1.0.0",
@@ -161,6 +161,43 @@
        "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/886623915",
        "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/lanaudio-v1.0.0/LanAudio-1.0.0.zip",
        "digest": "sha256:f3bf30670d022ef21b671d841d29b5b9c439d338021d6bce2ecf320969edd558"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mosszero",
+   "name": "Moss Zero",
+   "description": "Windows console multitool for inspecting local hardware and authorized networks, with Epson projector control.",
+   "category": "Tools",
+   "repo": "unknown-566/variadex-apps",
+   "tag_prefix": "mosszero-v",
+   "exe": "MossZero.exe",
+   "args": [],
+   "prerelease": false,
+   "author": {
+    "name": "v3lvics",
+    "github": "https://github.com/v3lvics",
+    "links": []
+   },
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aeac060e29faef90fbd7e5d750eaabf318859cb4/apps/mosszero/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aeac060e29faef90fbd7e5d750eaabf318859cb4/apps/mosszero/banner.png",
+   "releases": [
+    {
+     "tag_name": "mosszero-v0.5.1",
+     "name": "Moss Zero 0.5.1",
+     "body": "## Moss Zero 0.5.1\r\n\r\nFirst release on Variadex. A green-terminal multitool for Windows that inspects your hardware and authorized networks.\r\n\r\n### Features\r\n- Live Wi-Fi, Bluetooth, USB and local network discovery\r\n- Epson projector control over PJLink or the Epson Web API\r\n- Website mirroring for offline viewing, to a folder or ZIP\r\n- SHA-256 file hashing\r\n- Screen privacy masking, on by default\r\n\r\n### New in 0.5.1\r\n- Fixed Wget not being found right after its first automatic install\r\n- Now runs as a Windows app straight from Variadex\r\n\r\nType `help` to see all commands. Only scan and control networks and devices you're authorized to use.",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-12-17T13:19:02Z",
+     "assets": [
+      {
+       "name": "mosszero-0.5.1-win-x64.zip",
+       "size": 53673,
+       "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/895926022",
+       "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/mosszero-v0.5.1/mosszero-0.5.1-win-x64.zip",
+       "digest": "sha256:5c000a2f7aecbbcbe7726f0049c69af3663d0a1802c3de48a84c4310d19eccab"
       }
      ]
     }
@@ -187,8 +224,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/cc5099907e296abdd100f88218cc7fbb7159e1ca/apps/unktilz/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/cc5099907e296abdd100f88218cc7fbb7159e1ca/apps/unktilz/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aeac060e29faef90fbd7e5d750eaabf318859cb4/apps/unktilz/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/aeac060e29faef90fbd7e5d750eaabf318859cb4/apps/unktilz/banner.png",
    "releases": [
     {
      "tag_name": "unktilz-v1.31.0",
