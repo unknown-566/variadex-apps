@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_from": "a7987fd50c6d5d2a80a2ece1c2ca1f7f01efab5e",
+ "generated_from": "8eb73f41bfd17eed5750605056aeda6f78ccbce6",
  "apps": [
   {
    "id": "aam-saltman-must-die",
@@ -17,8 +17,8 @@
     "github": "https://github.com/kerevilo2",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/a7987fd50c6d5d2a80a2ece1c2ca1f7f01efab5e/apps/aam-saltman-must-die/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/a7987fd50c6d5d2a80a2ece1c2ca1f7f01efab5e/apps/aam-saltman-must-die/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/8eb73f41bfd17eed5750605056aeda6f78ccbce6/apps/aam-saltman-must-die/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/8eb73f41bfd17eed5750605056aeda6f78ccbce6/apps/aam-saltman-must-die/banner.png",
    "releases": [
     {
      "tag_name": "aam-saltman-must-die-v1.0.21",
@@ -60,6 +60,7 @@
    "id": "activitylarper",
    "name": "Activity LARPer",
    "description": "Show a game as running in Discord",
+   "category": "Tools",
    "repo": "unknown-566/variadex-apps",
    "tag_prefix": "activitylarper-v",
    "exe": "ActivityLARPer.exe",
@@ -70,8 +71,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/a7987fd50c6d5d2a80a2ece1c2ca1f7f01efab5e/apps/activitylarper/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/a7987fd50c6d5d2a80a2ece1c2ca1f7f01efab5e/apps/activitylarper/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/8eb73f41bfd17eed5750605056aeda6f78ccbce6/apps/activitylarper/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/8eb73f41bfd17eed5750605056aeda6f78ccbce6/apps/activitylarper/banner.png",
    "releases": [
     {
      "tag_name": "activitylarper-v1.0.0",
@@ -106,8 +107,8 @@
     "name": "AimDev",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/a7987fd50c6d5d2a80a2ece1c2ca1f7f01efab5e/apps/ftpmanager/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/a7987fd50c6d5d2a80a2ece1c2ca1f7f01efab5e/apps/ftpmanager/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/8eb73f41bfd17eed5750605056aeda6f78ccbce6/apps/ftpmanager/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/8eb73f41bfd17eed5750605056aeda6f78ccbce6/apps/ftpmanager/banner.png",
    "releases": [
     {
      "tag_name": "ftpmanager-v1.8.1",
@@ -143,8 +144,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/a7987fd50c6d5d2a80a2ece1c2ca1f7f01efab5e/apps/lanaudio/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/a7987fd50c6d5d2a80a2ece1c2ca1f7f01efab5e/apps/lanaudio/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/8eb73f41bfd17eed5750605056aeda6f78ccbce6/apps/lanaudio/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/8eb73f41bfd17eed5750605056aeda6f78ccbce6/apps/lanaudio/banner.png",
    "releases": [
     {
      "tag_name": "lanaudio-v1.0.0",
@@ -186,8 +187,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/a7987fd50c6d5d2a80a2ece1c2ca1f7f01efab5e/apps/unktilz/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/a7987fd50c6d5d2a80a2ece1c2ca1f7f01efab5e/apps/unktilz/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/8eb73f41bfd17eed5750605056aeda6f78ccbce6/apps/unktilz/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/8eb73f41bfd17eed5750605056aeda6f78ccbce6/apps/unktilz/banner.png",
    "releases": [
     {
      "tag_name": "unktilz-v1.31.0",
