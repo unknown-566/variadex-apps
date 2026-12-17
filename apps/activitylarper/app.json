@@ -2,6 +2,7 @@
   "id": "activitylarper",
   "name": "Activity LARPer",
   "description": "Show a game as running in Discord",
+  "category": "Tools",
   "exe": "ActivityLARPer.exe",
   "author": {
     "name": "unknown-566",
