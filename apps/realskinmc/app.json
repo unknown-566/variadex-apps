@@ -1,0 +1,12 @@
+{
+  "id": "realskinmc",
+  "name": "reaLskinMC",
+  "description": "Your webcam turns you into your own Minecraft skin, ready for OBS and streaming.",
+  "category": "Tools",
+  "exe": "reaLskinMC.exe",
+  "author": {
+    "name": "unknown-566",
+    "github": "https://github.com/unknown-566",
+    "links": []
+  }
+}
