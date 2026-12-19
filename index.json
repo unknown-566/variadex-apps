@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_from": "f8ac5e58274bd55753fe65f93c1f0614d09b273a",
+ "generated_from": "6de8cf3353c0fc468a523fc8509a6ee9b4f35161",
  "apps": [
   {
    "id": "aam-saltman-must-die",
@@ -17,8 +17,8 @@
     "github": "https://github.com/kerevilo2",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f8ac5e58274bd55753fe65f93c1f0614d09b273a/apps/aam-saltman-must-die/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f8ac5e58274bd55753fe65f93c1f0614d09b273a/apps/aam-saltman-must-die/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/6de8cf3353c0fc468a523fc8509a6ee9b4f35161/apps/aam-saltman-must-die/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/6de8cf3353c0fc468a523fc8509a6ee9b4f35161/apps/aam-saltman-must-die/banner.png",
    "releases": [
     {
      "tag_name": "aam-saltman-must-die-v1.0.21",
@@ -71,8 +71,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f8ac5e58274bd55753fe65f93c1f0614d09b273a/apps/activitylarper/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f8ac5e58274bd55753fe65f93c1f0614d09b273a/apps/activitylarper/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/6de8cf3353c0fc468a523fc8509a6ee9b4f35161/apps/activitylarper/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/6de8cf3353c0fc468a523fc8509a6ee9b4f35161/apps/activitylarper/banner.png",
    "releases": [
     {
      "tag_name": "activitylarper-v1.0.0",
@@ -107,8 +107,8 @@
     "name": "AimDev",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f8ac5e58274bd55753fe65f93c1f0614d09b273a/apps/ftpmanager/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f8ac5e58274bd55753fe65f93c1f0614d09b273a/apps/ftpmanager/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/6de8cf3353c0fc468a523fc8509a6ee9b4f35161/apps/ftpmanager/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/6de8cf3353c0fc468a523fc8509a6ee9b4f35161/apps/ftpmanager/banner.png",
    "releases": [
     {
      "tag_name": "ftpmanager-v1.8.1",
@@ -144,8 +144,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f8ac5e58274bd55753fe65f93c1f0614d09b273a/apps/lanaudio/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f8ac5e58274bd55753fe65f93c1f0614d09b273a/apps/lanaudio/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/6de8cf3353c0fc468a523fc8509a6ee9b4f35161/apps/lanaudio/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/6de8cf3353c0fc468a523fc8509a6ee9b4f35161/apps/lanaudio/banner.png",
    "releases": [
     {
      "tag_name": "lanaudio-v1.0.0",
@@ -181,8 +181,8 @@
     "github": "https://github.com/v3lvics",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f8ac5e58274bd55753fe65f93c1f0614d09b273a/apps/mosszero/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f8ac5e58274bd55753fe65f93c1f0614d09b273a/apps/mosszero/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/6de8cf3353c0fc468a523fc8509a6ee9b4f35161/apps/mosszero/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/6de8cf3353c0fc468a523fc8509a6ee9b4f35161/apps/mosszero/banner.png",
    "releases": [
     {
      "tag_name": "mosszero-v0.5.1",
@@ -198,6 +198,43 @@
        "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/895926022",
        "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/mosszero-v0.5.1/mosszero-0.5.1-win-x64.zip",
        "digest": "sha256:5c000a2f7aecbbcbe7726f0049c69af3663d0a1802c3de48a84c4310d19eccab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unkcam",
+   "name": "UnkCam",
+   "description": "Use your Android phone as a webcam on Windows 11. No ads, and nothing to install on the phone.",
+   "category": "Tools",
+   "repo": "unknown-566/variadex-apps",
+   "tag_prefix": "unkcam-v",
+   "exe": "UnkCam.exe",
+   "args": [],
+   "prerelease": false,
+   "author": {
+    "name": "unknown-566",
+    "github": "https://github.com/unknown-566",
+    "links": []
+   },
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/6de8cf3353c0fc468a523fc8509a6ee9b4f35161/apps/unkcam/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/6de8cf3353c0fc468a523fc8509a6ee9b4f35161/apps/unkcam/banner.png",
+   "releases": [
+    {
+     "tag_name": "unkcam-v1.0.0",
+     "name": "UnkCam 1.0.0",
+     "body": "First release.\r\n\r\nUse your Android phone as a webcam on Windows 11. No ads, and nothing to install on the phone.\r\n\r\n- Scan a QR code to connect over Wi-Fi or USB tethering\r\n- Zoom, camera switch, picture quality, 15/24/30 fps, pause, mirror and photos\r\n\r\nThe first start asks for admin permission to add the camera and a firewall rule. The app isn't signed, so Windows may warn you. Before removing it, open About and choose Remove camera driver and quit.",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-12-19T17:04:26Z",
+     "assets": [
+      {
+       "name": "unkcam-1.0.0.zip",
+       "size": 8005957,
+       "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/906876572",
+       "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/unkcam-v1.0.0/unkcam-1.0.0.zip",
+       "digest": "sha256:447d869579a0654a783358b2eedcd184dffdf471d7350ba65ea3cb50965c8db0"
       }
      ]
     }
@@ -224,8 +261,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f8ac5e58274bd55753fe65f93c1f0614d09b273a/apps/unktilz/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f8ac5e58274bd55753fe65f93c1f0614d09b273a/apps/unktilz/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/6de8cf3353c0fc468a523fc8509a6ee9b4f35161/apps/unktilz/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/6de8cf3353c0fc468a523fc8509a6ee9b4f35161/apps/unktilz/banner.png",
    "releases": [
     {
      "tag_name": "unktilz-v1.31.0",
