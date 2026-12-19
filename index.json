@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_from": "343967488b9d70e0f5bb19214698d559846426c3",
+ "generated_from": "e4254c2818aaa00018fdac845cdd1ce250261b59",
  "apps": [
   {
    "id": "aam-saltman-must-die",
@@ -17,8 +17,8 @@
     "github": "https://github.com/kerevilo2",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/343967488b9d70e0f5bb19214698d559846426c3/apps/aam-saltman-must-die/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/343967488b9d70e0f5bb19214698d559846426c3/apps/aam-saltman-must-die/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e4254c2818aaa00018fdac845cdd1ce250261b59/apps/aam-saltman-must-die/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e4254c2818aaa00018fdac845cdd1ce250261b59/apps/aam-saltman-must-die/banner.png",
    "releases": [
     {
      "tag_name": "aam-saltman-must-die-v1.0.21",
@@ -71,8 +71,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/343967488b9d70e0f5bb19214698d559846426c3/apps/activitylarper/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/343967488b9d70e0f5bb19214698d559846426c3/apps/activitylarper/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e4254c2818aaa00018fdac845cdd1ce250261b59/apps/activitylarper/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e4254c2818aaa00018fdac845cdd1ce250261b59/apps/activitylarper/banner.png",
    "releases": [
     {
      "tag_name": "activitylarper-v1.0.0",
@@ -107,8 +107,8 @@
     "name": "AimDev",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/343967488b9d70e0f5bb19214698d559846426c3/apps/ftpmanager/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/343967488b9d70e0f5bb19214698d559846426c3/apps/ftpmanager/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e4254c2818aaa00018fdac845cdd1ce250261b59/apps/ftpmanager/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e4254c2818aaa00018fdac845cdd1ce250261b59/apps/ftpmanager/banner.png",
    "releases": [
     {
      "tag_name": "ftpmanager-v1.8.1",
@@ -144,8 +144,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/343967488b9d70e0f5bb19214698d559846426c3/apps/lanaudio/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/343967488b9d70e0f5bb19214698d559846426c3/apps/lanaudio/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e4254c2818aaa00018fdac845cdd1ce250261b59/apps/lanaudio/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e4254c2818aaa00018fdac845cdd1ce250261b59/apps/lanaudio/banner.png",
    "releases": [
     {
      "tag_name": "lanaudio-v1.0.0",
@@ -181,8 +181,8 @@
     "github": "https://github.com/v3lvics",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/343967488b9d70e0f5bb19214698d559846426c3/apps/mosszero/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/343967488b9d70e0f5bb19214698d559846426c3/apps/mosszero/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e4254c2818aaa00018fdac845cdd1ce250261b59/apps/mosszero/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e4254c2818aaa00018fdac845cdd1ce250261b59/apps/mosszero/banner.png",
    "releases": [
     {
      "tag_name": "mosszero-v0.5.1",
@@ -204,6 +204,43 @@
    ]
   },
   {
+   "id": "realskinmc",
+   "name": "reaLskinMC",
+   "description": "Your webcam turns you into your own Minecraft skin, ready for OBS and streaming.",
+   "category": "Tools",
+   "repo": "unknown-566/variadex-apps",
+   "tag_prefix": "realskinmc-v",
+   "exe": "reaLskinMC.exe",
+   "args": [],
+   "prerelease": false,
+   "author": {
+    "name": "unknown-566",
+    "github": "https://github.com/unknown-566",
+    "links": []
+   },
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e4254c2818aaa00018fdac845cdd1ce250261b59/apps/realskinmc/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e4254c2818aaa00018fdac845cdd1ce250261b59/apps/realskinmc/banner.png",
+   "releases": [
+    {
+     "tag_name": "realskinmc-v1.0.0",
+     "name": "reaLskinMC 1.0.0",
+     "body": "First release.\r\n\r\n- Your webcam turns you into your own Minecraft skin, full body or waist-up\r\n- Load your skin, 3D layers, bending joints, Reactive and Smooth presets\r\n- Backgrounds and see-through mode for OBS\r\n- Camera preview is hidden from screen capture unless you turn that on\r\n\r\nNot an official Minecraft product.",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-12-19T17:09:31Z",
+     "assets": [
+      {
+       "name": "reaLskinMC-1.0.0.zip",
+       "size": 16611662,
+       "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/906896438",
+       "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/realskinmc-v1.0.0/reaLskinMC-1.0.0.zip",
+       "digest": "sha256:3d281afde2c96feccb2e19af018b9e4e46c6e976dc1abfe9c2b32ac5ab952d35"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "unkcam",
    "name": "UnkCam",
    "description": "Use your Android phone as a webcam on Windows 11. No ads, and nothing to install on the phone.",
@@ -218,8 +255,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/343967488b9d70e0f5bb19214698d559846426c3/apps/unkcam/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/343967488b9d70e0f5bb19214698d559846426c3/apps/unkcam/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e4254c2818aaa00018fdac845cdd1ce250261b59/apps/unkcam/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e4254c2818aaa00018fdac845cdd1ce250261b59/apps/unkcam/banner.png",
    "releases": [
     {
      "tag_name": "unkcam-v1.0.0",
@@ -261,8 +298,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/343967488b9d70e0f5bb19214698d559846426c3/apps/unktilz/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/343967488b9d70e0f5bb19214698d559846426c3/apps/unktilz/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e4254c2818aaa00018fdac845cdd1ce250261b59/apps/unktilz/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e4254c2818aaa00018fdac845cdd1ce250261b59/apps/unktilz/banner.png",
    "releases": [
     {
      "tag_name": "unktilz-v1.31.0",
