@@ -1,7 +1,7 @@
 {
   "id": "realskinmc",
   "name": "reaLskinMC",
-  "description": "Your webcam turns you into your own Minecraft skin, ready for OBS and streaming.",
+  "description": "Stand in front of your webcam and a Minecraft character wearing your skin copies your moves. Capture it in OBS for streams and calls.",
   "category": "Tools",
   "exe": "reaLskinMC.exe",
   "author": {
