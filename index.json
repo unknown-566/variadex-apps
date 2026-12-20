@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_from": "619c2a6d4adeac29b73f5d5310357fbb608bb390",
+ "generated_from": "232782213de3c7b96916657ed6e9da4394ae3653",
  "apps": [
   {
    "id": "aam-saltman-must-die",
@@ -17,8 +17,8 @@
     "github": "https://github.com/kerevilo2",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/619c2a6d4adeac29b73f5d5310357fbb608bb390/apps/aam-saltman-must-die/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/619c2a6d4adeac29b73f5d5310357fbb608bb390/apps/aam-saltman-must-die/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/232782213de3c7b96916657ed6e9da4394ae3653/apps/aam-saltman-must-die/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/232782213de3c7b96916657ed6e9da4394ae3653/apps/aam-saltman-must-die/banner.png",
    "releases": [
     {
      "tag_name": "aam-saltman-must-die-v1.0.21",
@@ -71,8 +71,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/619c2a6d4adeac29b73f5d5310357fbb608bb390/apps/activitylarper/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/619c2a6d4adeac29b73f5d5310357fbb608bb390/apps/activitylarper/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/232782213de3c7b96916657ed6e9da4394ae3653/apps/activitylarper/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/232782213de3c7b96916657ed6e9da4394ae3653/apps/activitylarper/banner.png",
    "releases": [
     {
      "tag_name": "activitylarper-v1.0.0",
@@ -107,8 +107,8 @@
     "name": "AimDev",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/619c2a6d4adeac29b73f5d5310357fbb608bb390/apps/ftpmanager/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/619c2a6d4adeac29b73f5d5310357fbb608bb390/apps/ftpmanager/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/232782213de3c7b96916657ed6e9da4394ae3653/apps/ftpmanager/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/232782213de3c7b96916657ed6e9da4394ae3653/apps/ftpmanager/banner.png",
    "releases": [
     {
      "tag_name": "ftpmanager-v1.8.1",
@@ -144,8 +144,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/619c2a6d4adeac29b73f5d5310357fbb608bb390/apps/lanaudio/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/619c2a6d4adeac29b73f5d5310357fbb608bb390/apps/lanaudio/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/232782213de3c7b96916657ed6e9da4394ae3653/apps/lanaudio/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/232782213de3c7b96916657ed6e9da4394ae3653/apps/lanaudio/banner.png",
    "releases": [
     {
      "tag_name": "lanaudio-v1.0.0",
@@ -181,8 +181,8 @@
     "github": "https://github.com/v3lvics",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/619c2a6d4adeac29b73f5d5310357fbb608bb390/apps/mosszero/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/619c2a6d4adeac29b73f5d5310357fbb608bb390/apps/mosszero/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/232782213de3c7b96916657ed6e9da4394ae3653/apps/mosszero/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/232782213de3c7b96916657ed6e9da4394ae3653/apps/mosszero/banner.png",
    "releases": [
     {
      "tag_name": "mosszero-v0.5.1",
@@ -218,8 +218,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/619c2a6d4adeac29b73f5d5310357fbb608bb390/apps/realskinmc/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/619c2a6d4adeac29b73f5d5310357fbb608bb390/apps/realskinmc/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/232782213de3c7b96916657ed6e9da4394ae3653/apps/realskinmc/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/232782213de3c7b96916657ed6e9da4394ae3653/apps/realskinmc/banner.png",
    "releases": [
     {
      "tag_name": "realskinmc-v1.0.1",
@@ -272,9 +272,26 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/619c2a6d4adeac29b73f5d5310357fbb608bb390/apps/unkcam/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/619c2a6d4adeac29b73f5d5310357fbb608bb390/apps/unkcam/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/232782213de3c7b96916657ed6e9da4394ae3653/apps/unkcam/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/232782213de3c7b96916657ed6e9da4394ae3653/apps/unkcam/banner.png",
    "releases": [
+    {
+     "tag_name": "unkcam-v1.1.0",
+     "name": "UnkCam 1.1.0",
+     "body": "UnkCam now has its own Android app. It is the main way to connect. The web page only helps you install it.\r\n\r\n- Scan the QR code from the PC window inside the app to connect. No typing addresses.\r\n- Disconnect button, in the app and in the PC window. The PC hides its QR code while a phone is connected. \"Connect a phone\" brings it back.\r\n- New app look. It follows light and dark mode, and your wallpaper colours on Android 12 and newer.\r\n- 0.5× zoom works with your phone's wide lens.\r\n- Video quality in real numbers: 720p or 1080p, up to your phone's best frame rate, and bitrate in Mbit/s. 4K at 30 fps if your phone gives other apps live 4K.\r\n- A button to collapse the connection card, and a mark on the brightness slider where the normal setting is.\r\n- No app? The small link \"Open in web (not recommended)\" starts a camera in Chrome. It has no wide lens, stops when Chrome isn't in front, and has lower quality.\r\n\r\nUpdating asks for admin permission once, because the camera driver changed. Install the new app from the page the QR code opens, over the old one.",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-12-20T21:32:16Z",
+     "assets": [
+      {
+       "name": "unkcam-1.1.0.zip",
+       "size": 8327550,
+       "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/912640666",
+       "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/unkcam-v1.1.0/unkcam-1.1.0.zip",
+       "digest": "sha256:5fd5469de06f36a53a6db1cd4f87c5a81e4ba60bedb3079c6e5fef7abf76427f"
+      }
+     ]
+    },
     {
      "tag_name": "unkcam-v1.0.0",
      "name": "UnkCam 1.0.0",
@@ -315,8 +332,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/619c2a6d4adeac29b73f5d5310357fbb608bb390/apps/unktilz/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/619c2a6d4adeac29b73f5d5310357fbb608bb390/apps/unktilz/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/232782213de3c7b96916657ed6e9da4394ae3653/apps/unktilz/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/232782213de3c7b96916657ed6e9da4394ae3653/apps/unktilz/banner.png",
    "releases": [
     {
      "tag_name": "unktilz-v1.31.0",
