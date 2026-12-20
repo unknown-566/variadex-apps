@@ -1,7 +1,7 @@
 {
   "id": "unkcam",
   "name": "UnkCam",
-  "description": "Use your Android phone as a webcam on Windows 11. No ads, and nothing to install on the phone.",
+  "description": "Use your Android phone as a webcam on Windows 11, with no ads. Connect with the small UnkCam app by scanning a QR code.",
   "category": "Tools",
   "exe": "UnkCam.exe",
   "author": {
