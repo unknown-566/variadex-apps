@@ -1,7 +1,7 @@
 {
   "id": "snip-that",
   "name": "snip that",
-  "description": "A fast Snipping Tool replacement. PrtSc freezes the screen, even over Task Manager and other admin windows; add arrows, boxes and blur on the spot. Runs as administrator and asks for permission on first start.",
+  "description": "A fast Snipping Tool replacement. PrtSc freezes the screen, even over Task Manager and other admin windows; add arrows, boxes and blur on the spot. Records your screen with sound, too. Runs as administrator and asks for permission on first start.",
   "category": "Tools",
   "exe": "snip-that.exe",
   "author": {
