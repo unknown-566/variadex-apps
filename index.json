@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_from": "bea1e77c7a45767cb30bccfe11149f344524c448",
+ "generated_from": "0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65",
  "apps": [
   {
    "id": "aam-saltman-must-die",
@@ -17,8 +17,8 @@
     "github": "https://github.com/kerevilo2",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/aam-saltman-must-die/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/aam-saltman-must-die/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/aam-saltman-must-die/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/aam-saltman-must-die/banner.png",
    "releases": [
     {
      "tag_name": "aam-saltman-must-die-v1.0.21",
@@ -71,8 +71,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/activitylarper/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/activitylarper/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/activitylarper/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/activitylarper/banner.png",
    "releases": [
     {
      "tag_name": "activitylarper-v1.0.0",
@@ -107,8 +107,8 @@
     "name": "AimDev",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/ftpmanager/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/ftpmanager/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/ftpmanager/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/ftpmanager/banner.png",
    "releases": [
     {
      "tag_name": "ftpmanager-v1.8.1",
@@ -144,8 +144,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/lanaudio/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/lanaudio/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/lanaudio/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/lanaudio/banner.png",
    "releases": [
     {
      "tag_name": "lanaudio-v1.0.0",
@@ -181,8 +181,8 @@
     "github": "https://github.com/v3lvics",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/mosszero/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/mosszero/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/mosszero/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/mosszero/banner.png",
    "releases": [
     {
      "tag_name": "mosszero-v0.5.1",
@@ -218,8 +218,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/realskinmc/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/realskinmc/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/realskinmc/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/realskinmc/banner.png",
    "releases": [
     {
      "tag_name": "realskinmc-v1.1.0",
@@ -289,8 +289,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/snip-that/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/snip-that/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/snip-that/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/snip-that/banner.png",
    "releases": [
     {
      "tag_name": "snip-that-v1.1.0",
@@ -343,8 +343,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/unkcam/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/unkcam/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/unkcam/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/unkcam/banner.png",
    "releases": [
     {
      "tag_name": "unkcam-v1.3.0",
@@ -437,8 +437,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/unktilz/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/bea1e77c7a45767cb30bccfe11149f344524c448/apps/unktilz/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/unktilz/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/unktilz/banner.png",
    "releases": [
     {
      "tag_name": "unktilz-v1.31.0",
@@ -454,6 +454,43 @@
        "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/889889240",
        "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/unktilz-v1.31.0/unktilz-1.31.0-win-x64.zip",
        "digest": "sha256:7927e43f2cf527ff3d881a6e95430d9e6af139ab94eb8d65094b0601b0bb2f0a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vrfpp",
+   "name": "vrFPP",
+   "description": "Play Minecraft Java in VR without a headset. One Android phone goes in a cardboard-style viewer, a second one becomes your hand, and vrFPP walks you through the setup. Still experimental, and only tried on a Pixel 10 and a Pixel 9a.",
+   "category": "Experimental",
+   "repo": "unknown-566/variadex-apps",
+   "tag_prefix": "vrfpp-v",
+   "exe": "vrFPP.exe",
+   "args": [],
+   "prerelease": false,
+   "author": {
+    "name": "unknown-566",
+    "github": "https://github.com/unknown-566",
+    "links": []
+   },
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/vrfpp/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/0fe6fd3b8fff1bc718f45fc8719b08f9ef69ba65/apps/vrfpp/banner.png",
+   "releases": [
+    {
+     "tag_name": "vrfpp-v0.6.0",
+     "name": "vrFPP 0.6.0",
+     "body": "First release on Variadex. vrFPP lets you play Minecraft Java in VR with two Android phones and no headset. It is experimental, so expect rough edges.\r\n\r\n**How it works**\r\n\r\n- One phone goes in a cardboard-style viewer and shows the game in 3D. It follows your head when you turn and move.\r\n- The other phone is your right hand. Point it to aim, swing it to hit, and use your thumb to walk, jump, place blocks and switch items.\r\n- vrFPP takes you through the setup in six steps. It installs ALVR, the phone app Phone PCVR and Vivecraft, and you scan QR codes to get the apps on your phones.\r\n\r\n**What you need**\r\n\r\n- A Windows PC that can run SteamVR, with Steam installed\r\n- Minecraft Java Edition with the official launcher\r\n- An Android phone that supports ARCore, and a viewer to put it in\r\n- A second Android phone (Android 8 or newer) for your hand\r\n- All three on the same Wi-Fi, 5 GHz if you can\r\n\r\n**Good to know**\r\n\r\n- It has only been tried with a Pixel 10 as the headset, a Pixel 9a as the hand and a GTX 1060.\r\n- Setup downloads a few hundred MB, plus SteamVR if you don't have it.\r\n- The phone apps aren't on Google Play, so Android will ask before it installs them.\r\n- The hand phone knows where it points but not where it is, so reaching forward does nothing.\r\n- Your left hand doesn't move. It only lends its buttons.\r\n- Clear the floor around you before you put the viewer on.",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-12-23T11:26:18Z",
+     "assets": [
+      {
+       "name": "vrfpp-0.6.0.zip",
+       "size": 3384507,
+       "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/927611308",
+       "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/vrfpp-v0.6.0/vrfpp-0.6.0.zip",
+       "digest": "sha256:770765cb6204269ea75939f62e6c483ca01ce5356a915050d8515f8bd8efd14d"
       }
      ]
     }
