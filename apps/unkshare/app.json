@@ -1,0 +1,12 @@
+{
+  "id": "unkshare",
+  "name": "UnkShare",
+  "description": "Send files between Windows PCs and Android phones, on the same Wi-Fi or to friends anywhere in the world. No size limit, no account, no ads. Everyone is a little creature that eats the files. The Android app is included: scan a QR code to install it.",
+  "category": "Tools",
+  "exe": "UnkShare.exe",
+  "author": {
+    "name": "unknown-566",
+    "github": "https://github.com/unknown-566",
+    "links": []
+  }
+}
