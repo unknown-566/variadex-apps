@@ -1,0 +1,12 @@
+{
+  "id": "vrfpp",
+  "name": "vrFPP",
+  "description": "Play Minecraft Java in VR without a headset. One Android phone goes in a cardboard-style viewer, a second one becomes your hand, and vrFPP walks you through the setup. Still experimental, and only tried on a Pixel 10 and a Pixel 9a.",
+  "category": "Experimental",
+  "exe": "vrFPP.exe",
+  "author": {
+    "name": "unknown-566",
+    "github": "https://github.com/unknown-566",
+    "links": []
+  }
+}
