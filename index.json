@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_from": "255e70f64196d7f49a53e79a985e913e09d6b72a",
+ "generated_from": "f735785831cf769c4169368b12bd7f277f0c3d78",
  "apps": [
   {
    "id": "aam-saltman-must-die",
@@ -17,8 +17,8 @@
     "github": "https://github.com/kerevilo2",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/aam-saltman-must-die/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/aam-saltman-must-die/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/aam-saltman-must-die/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/aam-saltman-must-die/banner.png",
    "releases": [
     {
      "tag_name": "aam-saltman-must-die-v1.0.21",
@@ -71,8 +71,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/activitylarper/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/activitylarper/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/activitylarper/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/activitylarper/banner.png",
    "releases": [
     {
      "tag_name": "activitylarper-v1.0.0",
@@ -107,8 +107,8 @@
     "name": "AimDev",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/ftpmanager/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/ftpmanager/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/ftpmanager/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/ftpmanager/banner.png",
    "releases": [
     {
      "tag_name": "ftpmanager-v1.8.1",
@@ -144,8 +144,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/lanaudio/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/lanaudio/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/lanaudio/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/lanaudio/banner.png",
    "releases": [
     {
      "tag_name": "lanaudio-v1.0.0",
@@ -181,8 +181,8 @@
     "github": "https://github.com/v3lvics",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/mosszero/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/mosszero/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/mosszero/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/mosszero/banner.png",
    "releases": [
     {
      "tag_name": "mosszero-v0.5.1",
@@ -218,8 +218,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/realskinmc/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/realskinmc/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/realskinmc/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/realskinmc/banner.png",
    "releases": [
     {
      "tag_name": "realskinmc-v1.1.0",
@@ -289,8 +289,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/snip-that/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/snip-that/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/snip-that/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/snip-that/banner.png",
    "releases": [
     {
      "tag_name": "snip-that-v1.1.1",
@@ -360,8 +360,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/unkcam/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/unkcam/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/unkcam/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/unkcam/banner.png",
    "releases": [
     {
      "tag_name": "unkcam-v1.3.0",
@@ -448,8 +448,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/unkshare/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/unkshare/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/unkshare/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/unkshare/banner.png",
    "releases": [
     {
      "tag_name": "unkshare-v2.2.2",
@@ -508,9 +508,26 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/unktilz/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/unktilz/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/unktilz/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/unktilz/banner.png",
    "releases": [
+    {
+     "tag_name": "unktilz-v1.33.0",
+     "name": "unktilz 1.33.0",
+     "body": "- unktilz is now a real app with its own window. No terminal and no browser tab.\n- Closing the window closes everything. Links to other sites open in your browser.\n- The Video & audio downloader's programs stay installed after an update.\n\n**Did you save things in unktilz before?** They're still in your browser. Leave the app open, go to `localhost:5173/backup` in that browser and download the backup, then load it on the Backup page in the app.\n\nThe app needs Microsoft's WebView2, which comes with Windows 11. If it's missing, the app offers to open the download page.\n",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-12-25T19:12:50Z",
+     "assets": [
+      {
+       "name": "unktilz-1.33.0-win-x64.zip",
+       "size": 90691588,
+       "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/942298999",
+       "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/unktilz-v1.33.0/unktilz-1.33.0-win-x64.zip",
+       "digest": "sha256:a2b1b84f92d54069700b3f6cd27bc87b41d0939989b254a755d679fdb01b15f1"
+      }
+     ]
+    },
     {
      "tag_name": "unktilz-v1.32.0",
      "name": "unktilz 1.32.0",
@@ -562,8 +579,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/vrfpp/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/255e70f64196d7f49a53e79a985e913e09d6b72a/apps/vrfpp/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/vrfpp/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/f735785831cf769c4169368b12bd7f277f0c3d78/apps/vrfpp/banner.png",
    "releases": [
     {
      "tag_name": "vrfpp-v0.7.0",
