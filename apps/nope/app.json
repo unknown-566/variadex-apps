@@ -1,0 +1,12 @@
+{
+  "id": "nope",
+  "name": "Nope",
+  "description": "Ad blocker for Chrome, Edge, Brave, Opera and Vivaldi. Removes ads, trackers, cookie banners and sign-up forms, YouTube ads included. Pick a browser to add it, or update the copy you already have.",
+  "category": "Tools",
+  "exe": "NopeInstaller.exe",
+  "author": {
+    "name": "unknown-566",
+    "github": "https://github.com/unknown-566",
+    "links": []
+  }
+}
