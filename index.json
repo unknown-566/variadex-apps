@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_from": "e5cbf295036ddb756284c58930c89c1a5a34b078",
+ "generated_from": "582dc2f1e79c2dbddc09acf20ed041135e15ca75",
  "apps": [
   {
    "id": "aam-saltman-must-die",
@@ -17,8 +17,8 @@
     "github": "https://github.com/kerevilo2",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/aam-saltman-must-die/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/aam-saltman-must-die/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/aam-saltman-must-die/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/aam-saltman-must-die/banner.png",
    "releases": [
     {
      "tag_name": "aam-saltman-must-die-v1.0.21",
@@ -71,8 +71,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/activitylarper/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/activitylarper/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/activitylarper/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/activitylarper/banner.png",
    "releases": [
     {
      "tag_name": "activitylarper-v1.0.0",
@@ -107,8 +107,8 @@
     "name": "AimDev",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/ftpmanager/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/ftpmanager/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/ftpmanager/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/ftpmanager/banner.png",
    "releases": [
     {
      "tag_name": "ftpmanager-v1.8.1",
@@ -144,8 +144,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/lanaudio/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/lanaudio/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/lanaudio/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/lanaudio/banner.png",
    "releases": [
     {
      "tag_name": "lanaudio-v1.0.0",
@@ -181,8 +181,8 @@
     "github": "https://github.com/v3lvics",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/mosszero/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/mosszero/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/mosszero/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/mosszero/banner.png",
    "releases": [
     {
      "tag_name": "mosszero-v0.5.1",
@@ -204,6 +204,43 @@
    ]
   },
   {
+   "id": "nope",
+   "name": "Nope",
+   "description": "Ad blocker for Chrome, Edge, Brave, Opera and Vivaldi. Removes ads, trackers, cookie banners and sign-up forms, YouTube ads included. Pick a browser to add it, or update the copy you already have.",
+   "category": "Tools",
+   "repo": "unknown-566/variadex-apps",
+   "tag_prefix": "nope-v",
+   "exe": "NopeInstaller.exe",
+   "args": [],
+   "prerelease": false,
+   "author": {
+    "name": "unknown-566",
+    "github": "https://github.com/unknown-566",
+    "links": []
+   },
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/nope/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/nope/banner.png",
+   "releases": [
+    {
+     "tag_name": "nope-v1.1.0",
+     "name": "Nope 1.1.0",
+     "body": "Nope is an ad blocker for your browser. It removes ads (YouTube too), trackers, cookie banners and sign-up forms.\r\n\r\n- Pick a browser and add Nope to it: Chrome, Edge, Brave, Opera, Opera GX or Vivaldi.\r\n- The first time, you click **Load unpacked** in the browser yourself. Nope shows you what to paste where and tells you when it worked.\r\n- Already have Nope? It finds your copy and updates it in the same folder. Your settings stay.\r\n- It also repairs missing files and brings back a deleted folder.\r\n\r\n**Updating from 1.0.0:** click the Nope icon in your browser once after the update. Later versions switch over by themselves.\r\n\r\nTurn off your old ad blocker, because two at once can break pages.\r\n\r\nFilter lists: EasyList, EasyPrivacy, uBlock Origin filters, EasyList Czech and Slovak. Licences are in the extension's README.",
+     "draft": false,
+     "prerelease": false,
+     "published_at": "2026-12-26T22:09:26Z",
+     "assets": [
+      {
+       "name": "Nope-v1.1.0-win-x64.zip",
+       "size": 5421852,
+       "url": "https://api.github.com/repos/unknown-566/variadex-apps/releases/assets/948881598",
+       "browser_download_url": "https://github.com/unknown-566/variadex-apps/releases/download/nope-v1.1.0/Nope-v1.1.0-win-x64.zip",
+       "digest": "sha256:c7f551c4b571a681df9a41e923d6aed46d655972fc2dff340d8b76331a010936"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "realskinmc",
    "name": "reaLskinMC",
    "description": "Stand in front of your webcam and a Minecraft character wearing your skin copies your moves. Capture it in OBS for streams and calls.",
@@ -218,8 +255,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/realskinmc/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/realskinmc/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/realskinmc/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/realskinmc/banner.png",
    "releases": [
     {
      "tag_name": "realskinmc-v1.1.0",
@@ -289,8 +326,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/snip-that/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/snip-that/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/snip-that/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/snip-that/banner.png",
    "releases": [
     {
      "tag_name": "snip-that-v1.1.1",
@@ -360,8 +397,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/unkcam/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/unkcam/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/unkcam/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/unkcam/banner.png",
    "releases": [
     {
      "tag_name": "unkcam-v1.3.0",
@@ -448,8 +485,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/unkshare/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/unkshare/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/unkshare/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/unkshare/banner.png",
    "releases": [
     {
      "tag_name": "unkshare-v2.2.3",
@@ -519,8 +556,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/unktilz/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/unktilz/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/unktilz/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/unktilz/banner.png",
    "releases": [
     {
      "tag_name": "unktilz-v1.33.1",
@@ -607,8 +644,8 @@
     "github": "https://github.com/unknown-566",
     "links": []
    },
-   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/vrfpp/icon.png",
-   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/e5cbf295036ddb756284c58930c89c1a5a34b078/apps/vrfpp/banner.png",
+   "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/vrfpp/icon.png",
+   "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/582dc2f1e79c2dbddc09acf20ed041135e15ca75/apps/vrfpp/banner.png",
    "releases": [
     {
      "tag_name": "vrfpp-v0.7.0",
